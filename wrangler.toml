@@ -1,0 +1,9 @@
+name = "node-chat-server"
+main = "src/cloudflare/index.js"
+compatibility_date = "2026-12-21"
+compatibility_flags = ["nodejs_compat"]
+
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "cf91a1e91b3c4225a4bb2f5292a5f1d2"
+remote = true
